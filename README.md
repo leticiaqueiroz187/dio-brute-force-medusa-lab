@@ -1,4 +1,4 @@
-# Simulação de Ataques de Força Bruta com Kali Linux e Medusa (Visão Purple Team)
+# Simulação de Ataques de Força Bruta com Kali Linux e Medusa
 
 Projeto prático desenvolvido para o desafio de cibersegurança da DIO, simulando ataques controlados de força bruta e *password spraying* em ambiente isolado (Metasploitable 2 / DVWA), com foco no protocolo **SMB**, validação via `smbclient` e medidas defensivas de mitigação.
 
